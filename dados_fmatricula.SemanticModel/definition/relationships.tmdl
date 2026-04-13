@@ -1,0 +1,46 @@
+relationship 2724306e-27c4-49ba-a515-7cc5053073c9
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fMatriculas.dt_matricula
+	toColumn: LocalDateTable_f7bc4171-0926-41b1-978f-2367119473d9.Date
+
+relationship fcb46bf6-2774-4769-9811-f24d06f162b0
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fMatriculas.dt_fim
+	toColumn: LocalDateTable_5776abcc-9f21-4f11-bafb-51ab036e616b.Date
+
+relationship AutoDetected_f8212469-c47e-4b0e-acd1-f80a9c560de8
+	fromColumn: fMatriculas.nome_curso
+	toColumn: DimCurso.nome_curso
+
+relationship AutoDetected_186c257f-3490-4aa3-a55b-fcd293bb7c07
+	fromColumn: fMatriculas.municipio_pessoa
+	toColumn: DimEndereco.municipio_pessoa
+
+relationship AutoDetected_d42b5822-7b1f-4840-b8c3-edf12aecc363
+	fromColumn: fMatriculas.conteudista
+	toColumn: DimConteudista.conteudista
+
+relationship AutoDetected_b4c036f4-0dd3-46ee-9480-c8d5625fe44f
+	fromColumn: fMatriculas.tematica
+	toColumn: DimTematica.tematica
+
+relationship AutoDetected_7a69af24-14f7-4904-8719-b84240e0c883
+	fromColumn: fMatriculas.codigo_pessoa
+	toColumn: DimPessoa.codigo_pessoa
+
+relationship AutoDetected_173d9708-73ce-416e-8e7d-2f30347f4bb6
+	fromColumn: fMatriculas.'DimPoder.cod_poder'
+	toColumn: DimPoder.cod_poder
+
+relationship AutoDetected_cb96315a-7785-437c-900e-8169196acd29
+	fromColumn: fMatriculas.'DimEsfera.cod_esfera'
+	toColumn: DimEsfera.cod_esfera
+
+relationship AutoDetected_26382358-41c7-461c-89eb-09c22dcde09f
+	fromColumn: fMatriculas.'DimInstituicao.cod_instituicao'
+	toColumn: DimInstituicao.cod_instituicao
+
+relationship fce554cd-a5d5-23eb-2e34-c5ad15f15231
+	fromColumn: fMatriculas.cod_turma
+	toColumn: DimTurma.cod_turma
+

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "dados_fmatricula"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "73898bcb-4bb5-45c5-a8b3-f23d35bc5f0e"
+  }
+}

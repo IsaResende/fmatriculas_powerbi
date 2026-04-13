@@ -1,0 +1,265 @@
+table fMatriculas
+	lineageTag: 0737b874-8c5e-481d-8623-f484d225ab30
+
+	column cod_matricula
+		dataType: string
+		lineageTag: f3f0eafb-54d8-4f2c-925c-0a6dfb2fcfe0
+		summarizeBy: none
+		sourceColumn: cod_matricula
+
+		annotation SummarizationSetBy = Automatic
+
+	column dt_matricula
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 3367dc57-c2d0-40d0-8fd7-c7090b155643
+		summarizeBy: none
+		sourceColumn: dt_matricula
+
+		variation Variation
+			isDefault
+			relationship: 2724306e-27c4-49ba-a515-7cc5053073c9
+			defaultHierarchy: LocalDateTable_f7bc4171-0926-41b1-978f-2367119473d9.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column nacionalidade
+		dataType: string
+		lineageTag: 366226fe-4d41-471d-9795-a3fd0cf09cb5
+		summarizeBy: none
+		sourceColumn: nacionalidade
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_turma
+		dataType: int64
+		formatString: 0
+		lineageTag: 3173e57f-578a-4822-9e72-9a693bcbc7e6
+		summarizeBy: none
+		sourceColumn: cod_turma
+
+		annotation SummarizationSetBy = Automatic
+
+	column nome_turma
+		dataType: string
+		lineageTag: afc014ef-a1fd-4d5d-ac52-5009c5cc0b78
+		summarizeBy: none
+		sourceColumn: nome_turma
+
+		annotation SummarizationSetBy = Automatic
+
+	column modalidade_turma
+		dataType: string
+		lineageTag: a6c6ab11-1395-456d-9a29-132a4d63f2e9
+		summarizeBy: none
+		sourceColumn: modalidade_turma
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_curso
+		dataType: int64
+		formatString: 0
+		lineageTag: 08b8e3a4-0718-43cf-ac12-5f3de7ca6282
+		summarizeBy: sum
+		sourceColumn: cod_curso
+
+		annotation SummarizationSetBy = Automatic
+
+	column nome_curso
+		dataType: string
+		lineageTag: 01e01b30-8037-48ed-ba3e-010d2a7df7b2
+		summarizeBy: none
+		sourceColumn: nome_curso
+
+		annotation SummarizationSetBy = Automatic
+
+	column carga_horaria
+		dataType: int64
+		formatString: 0
+		lineageTag: c270c74a-a777-4e38-96c0-488f317c6dd8
+		summarizeBy: sum
+		sourceColumn: carga_horaria
+
+		annotation SummarizationSetBy = Automatic
+
+	column dt_fim
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 448319ed-4572-4deb-80fb-58b0857c2035
+		summarizeBy: none
+		sourceColumn: dt_fim
+
+		variation Variation
+			isDefault
+			relationship: fcb46bf6-2774-4769-9811-f24d06f162b0
+			defaultHierarchy: LocalDateTable_5776abcc-9f21-4f11-bafb-51ab036e616b.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column sit_turma
+		dataType: string
+		lineageTag: 7984c2cc-3315-4b0e-bc0c-2c0788dbf9df
+		summarizeBy: none
+		sourceColumn: sit_turma
+
+		annotation SummarizationSetBy = Automatic
+
+	column instituicao
+		dataType: string
+		lineageTag: 4c0827e9-935c-41ad-82a2-c8b7c87c4e6f
+		summarizeBy: none
+		sourceColumn: instituicao
+
+		annotation SummarizationSetBy = Automatic
+
+	column municipio_pessoa
+		dataType: string
+		lineageTag: cfa2dbe3-0349-4c0c-9792-a0a106990bcf
+		summarizeBy: none
+		sourceColumn: municipio_pessoa
+
+		annotation SummarizationSetBy = Automatic
+
+	column uf_pessoa
+		dataType: string
+		lineageTag: 9ae1ccf2-e69f-4adb-83ec-ef279f1b3b5b
+		summarizeBy: none
+		sourceColumn: uf_pessoa
+
+		annotation SummarizationSetBy = Automatic
+
+	column conteudista
+		dataType: string
+		lineageTag: 9fb698a5-30b6-4a83-a6da-39a748bb5e25
+		summarizeBy: none
+		sourceColumn: conteudista
+
+		annotation SummarizationSetBy = Automatic
+
+	column tematica
+		dataType: string
+		lineageTag: ad00efc0-7860-4d89-b437-f12009bf15fc
+		summarizeBy: none
+		sourceColumn: tematica
+
+		annotation SummarizationSetBy = Automatic
+
+	column codigo_pessoa
+		dataType: string
+		lineageTag: 897f208a-4c7e-4f2a-9810-9f92360b46f8
+		summarizeBy: none
+		sourceColumn: codigo_pessoa
+
+		annotation SummarizationSetBy = Automatic
+
+	column sexo
+		dataType: string
+		lineageTag: cc778b92-34d3-4358-b435-26ef2d9c9008
+		summarizeBy: none
+		sourceColumn: sexo
+
+		annotation SummarizationSetBy = Automatic
+
+	column idade
+		dataType: int64
+		formatString: 0
+		lineageTag: d5e1f78e-b7c3-439f-a2b1-87eee916deaf
+		summarizeBy: sum
+		sourceColumn: idade
+
+		annotation SummarizationSetBy = Automatic
+
+	column sit_matricula
+		dataType: string
+		lineageTag: 2902022c-a645-488d-8f71-7e533718bed9
+		summarizeBy: none
+		sourceColumn: sit_matricula
+
+		annotation SummarizationSetBy = Automatic
+
+	column email_pessoa
+		dataType: string
+		lineageTag: 36be6636-4f35-4d44-902d-58c56fddb27d
+		summarizeBy: none
+		sourceColumn: email_pessoa
+
+		annotation SummarizationSetBy = Automatic
+
+	column telefone_pessoa
+		dataType: int64
+		formatString: 0
+		lineageTag: 43d9bdb1-1544-47a0-800f-6bb29f487b35
+		summarizeBy: sum
+		sourceColumn: telefone_pessoa
+
+		annotation SummarizationSetBy = Automatic
+
+	column email_conteudista
+		dataType: string
+		lineageTag: 4ddf0d7b-e224-4f1f-b739-5b1152095282
+		summarizeBy: none
+		sourceColumn: email_conteudista
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'DimPoder.cod_poder'
+		dataType: int64
+		formatString: 0
+		lineageTag: 66830a2c-7438-4b24-ac23-fed102041f60
+		summarizeBy: none
+		sourceColumn: DimPoder.cod_poder
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'DimEsfera.cod_esfera'
+		dataType: int64
+		formatString: 0
+		lineageTag: 0bfd5be6-c1a3-413b-b407-5c9805c41ff0
+		summarizeBy: none
+		sourceColumn: DimEsfera.cod_esfera
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'DimTematica.cod_tematica'
+		dataType: int64
+		formatString: 0
+		lineageTag: e9aabc63-bdce-467d-8838-dba4e91ac8a0
+		summarizeBy: sum
+		sourceColumn: DimTematica.cod_tematica
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'DimInstituicao.cod_instituicao'
+		dataType: int64
+		formatString: 0
+		lineageTag: fdd0e682-c16f-41f8-aa44-9d955f23e83d
+		summarizeBy: none
+		sourceColumn: DimInstituicao.cod_instituicao
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fMatriculas = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents("C:\Users\Isadora\Downloads\amostra_evg (1).csv"),[Delimiter=",", Columns=25, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"cod_matricula", type text}, {"dt_matricula", type datetime}, {"nacionalidade", type text}, {"cod_turma", Int64.Type}, {"nome_turma", type text}, {"modalidade_turma", type text}, {"cod_curso", Int64.Type}, {"nome_curso", type text}, {"carga_horaria", Int64.Type}, {"dt_fim", type datetime}, {"sit_turma", type text}, {"instituicao", type text}, {"municipio_pessoa", type text}, {"uf_pessoa", type text}, {"conteudista", type text}, {"tematica", type text}, {"codigo_pessoa", type text}, {"sexo", type text}, {"idade", Int64.Type}, {"sit_matricula", type text}, {"poder", type text}, {"esfera", type text}, {"email_pessoa", type text}, {"telefone_pessoa", Int64.Type}, {"email_conteudista", type text}}),
+				    #"Consultas Mescladas" = Table.NestedJoin(#"Tipo Alterado", {"poder"}, DimPoder, {"poder"}, "DimPoder", JoinKind.LeftOuter),
+				    #"DimPoder Expandido" = Table.ExpandTableColumn(#"Consultas Mescladas", "DimPoder", {"cod_poder"}, {"DimPoder.cod_poder"}),
+				    #"Consultas Mescladas1" = Table.NestedJoin(#"DimPoder Expandido", {"esfera"}, DimEsfera, {"esfera"}, "DimEsfera", JoinKind.LeftOuter),
+				    #"DimEsfera Expandido" = Table.ExpandTableColumn(#"Consultas Mescladas1", "DimEsfera", {"cod_esfera"}, {"DimEsfera.cod_esfera"}),
+				    #"Consultas Mescladas2" = Table.NestedJoin(#"DimEsfera Expandido", {"nacionalidade"}, DimPessoa, {"nacionalidade"}, "DimPessoa", JoinKind.LeftOuter),
+				    #"Colunas Removidas" = Table.RemoveColumns(#"Consultas Mescladas2",{"DimPessoa", "poder", "esfera"}),
+				    #"Consultas Mescladas3" = Table.NestedJoin(#"Colunas Removidas", {"tematica"}, DimTematica, {"tematica"}, "DimTematica", JoinKind.LeftOuter),
+				    #"DimTematica Expandido" = Table.ExpandTableColumn(#"Consultas Mescladas3", "DimTematica", {"cod_tematica"}, {"DimTematica.cod_tematica"}),
+				    #"Consultas Mescladas4" = Table.NestedJoin(#"DimTematica Expandido", {"instituicao"}, DimInstituicao, {"instituicao"}, "DimInstituicao", JoinKind.LeftOuter),
+				    #"DimInstituicao Expandido" = Table.ExpandTableColumn(#"Consultas Mescladas4", "DimInstituicao", {"cod_instituicao"}, {"DimInstituicao.cod_instituicao"}),
+				    #"Consultas Mescladas5" = Table.NestedJoin(#"DimInstituicao Expandido", {"conteudista"}, DimConteudista, {"conteudista"}, "DimConteudista", JoinKind.LeftOuter)
+				in
+				    #"Consultas Mescladas5"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+
