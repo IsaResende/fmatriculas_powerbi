@@ -15,4 +15,4 @@ Este repositório contém a implementação de um modelo de dados Star Schema de
 ├── README.md             # Documentação do projeto
 └── .gitignore            # Arquivos e extensões ignoradas
 
-![Modelo Conceitual e Logico](drawdbimagem.png)
+![Modelo Conceitual e Logico](fMatriculas_2026-04-13T17_26_40.521Z.svg)
