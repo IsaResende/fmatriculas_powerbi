@@ -14,3 +14,5 @@ Este repositório contém a implementação de um modelo de dados Star Schema de
 ├── projeto.pbip          # Projeto do Power BI
 ├── README.md             # Documentação do projeto
 └── .gitignore            # Arquivos e extensões ignoradas
+
+![Modelo Conceitual e Logico](drawdbimagem.png)
